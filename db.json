@@ -134189,6 +134189,140 @@
 		}
 	],
 		"p_na": [
+		{
+			"version": 1,
+			"gifUrl": "",
+			"bgVideoUrl": [
+				""
+			],
+			"fontUrl": [
+				""
+			],
+			"bgImageUrl": [
+				""
+			],
+			"bgMusicUrl": "https://cdn.hootout.com/VidyBack-videos/vbe_G3YAM_1774437146330_Starlight_Strut.mp3",
+			"fillEnabled": true,
+			"forWebsites": [],
+			"pro": false,
+			"createdOn": "2026-12-11T03:58:00.000Z",
+			"extraComps": [
+				{
+					"index": 4,
+					"compId": "1705389346749_19- brand outro-post-wth-elements"
+				}
+			],
+			"widgetsDefinition": [
+				{
+					"mappingKeyMandatory": false,
+					"Height": "100%",
+					"Width": "100%",
+					"StartTime": 0,
+					"EndTime": -1,
+					"URLS": [],
+					"mappingKeyValue": "",
+					"URL": "https://cdn.hootout.com/VidyBack-videos/templates/27-new-collection-square-template-1796961407729.json",
+					"X": "0.0%",
+					"Y": "0.0%",
+					"type": "SVG_SINGLE",
+					"duration": 10
+				}
+			],
+			"type": "Instagram Posts",
+			"name": "27-new-collection-square-template",
+			"brandEnabled": false,
+			"brandType": "X1",
+			"category": [
+				"p_na"
+			],
+			"vidUrl": "https://cdn.hootout.com/VidyBack-videos/HPPaDctgF5UP63QYPLqotr9kg5I2/api/kESkVYxwfGlndmuS5eta.mp4",
+			"thumbUrl": "https://cdn.hootout.com/VidyBack-videos/HPPaDctgF5UP63QYPLqotr9kg5I2/api/cR3i0x9Iwvo3Z9sIOuL8.jpg",
+			"imageType": "Instagram Posts",
+			"outroType": null,
+			"introType": null,
+			"Height": 1080,
+			"Width": 1080,
+			"height": 1080,
+			"width": 1080,
+			"introId": null,
+			"outroId": null,
+			"isTransparent": false,
+			"AddId": "",
+			"volume": 0.9,
+			"noBlur": true,
+			"month": "december",
+			"isMultipleTemplate": true,
+			"id": "C9pkdFIjEJ2LVlp2h4xQG",
+			"templateId": "C9pkdFIjEJ2LVlp2h4xQG",
+			"previews": []
+		},
+		{
+			"version": 1,
+			"gifUrl": "",
+			"bgVideoUrl": [
+				""
+			],
+			"fontUrl": [
+				""
+			],
+			"bgImageUrl": [
+				""
+			],
+			"bgMusicUrl": "https://cdn.hootout.com/VidyBack-videos/vbe_G3YAM_1774437146330_Starlight_Strut.mp3",
+			"fillEnabled": true,
+			"forWebsites": [],
+			"pro": false,
+			"createdOn": "2026-12-11T03:58:00.000Z",
+			"extraComps": [
+				{
+					"index": 4,
+					"compId": "1705389346749_19- brand outro-post-wth-elements"
+				}
+			],
+			"widgetsDefinition": [
+				{
+					"mappingKeyMandatory": false,
+					"Height": "100%",
+					"Width": "100%",
+					"StartTime": 0,
+					"EndTime": -1,
+					"URLS": [],
+					"mappingKeyValue": "",
+					"URL": "https://cdn.hootout.com/VidyBack-videos/templates/27-new-collection-square-template-1796961407729.json",
+					"X": "0.0%",
+					"Y": "0.0%",
+					"type": "SVG_SINGLE",
+					"duration": 10
+				}
+			],
+			"type": "Instagram Posts",
+			"name": "27-new-collection-square-template",
+			"brandEnabled": false,
+			"brandType": "X1",
+			"category": [
+				"p_na"
+			],
+			"vidUrl": "https://cdn.hootout.com/VidyBack-videos/HPPaDctgF5UP63QYPLqotr9kg5I2/api/kESkVYxwfGlndmuS5eta.mp4",
+			"thumbUrl": "https://cdn.hootout.com/VidyBack-videos/HPPaDctgF5UP63QYPLqotr9kg5I2/api/cR3i0x9Iwvo3Z9sIOuL8.jpg",
+			"imageType": "Instagram Posts",
+			"outroType": null,
+			"introType": null,
+			"Height": 1080,
+			"Width": 1080,
+			"height": 1080,
+			"width": 1080,
+			"introId": null,
+			"outroId": null,
+			"isTransparent": false,
+			"AddId": "",
+			"volume": 0.9,
+			"noBlur": true,
+			"month": "december",
+			"isMultipleTemplate": true,
+			"id": "C9pkdFIjEJ2LVlp2h4xQG",
+			"templateId": "C9pkdFIjEJ2LVlp2h4xQG",
+			"previews": []
+		},
 				{
 			"version": 1,
 			"gifUrl": "",
