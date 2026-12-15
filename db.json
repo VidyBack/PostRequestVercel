@@ -34926,6 +34926,142 @@
 			"fillEnabled": true,
 			"forWebsites": [],
 			"pro": false,
+			"createdOn": "2026-12-15T06:36:00.000Z",
+			"extraComps": [
+				{
+					"index": 2,
+					"compId": "1705320145920_19-brnad Outro-with elements"
+				}
+			],
+			"widgetsDefinition": [
+				{
+					"mappingKeyMandatory": false,
+					"Height": "100%",
+					"Width": "100%",
+					"StartTime": 0,
+					"EndTime": -1,
+					"URLS": [],
+					"mappingKeyValue": "",
+					"URL": "https://cdn.hootout.com/VidyBack-videos/templates/29-christmas-special-offer-story-template-1797316491121.json",
+					"X": "0.0%",
+					"Y": "0.0%",
+					"type": "SVG_SINGLE",
+					"duration": 10
+				}
+			],
+			"type": "Instagram Stories",
+			"name": "29-christmas-special-offer-story-template",
+			"brandEnabled": false,
+			"brandType": "X1",
+			"category": [
+				"p_fest"
+			],
+			"vidUrl": "https://cdn.hootout.com/VidyBack-videos/HPPaDctgF5UP63QYPLqotr9kg5I2/api/l8qqfk9BRrh3eUB3d0yc.mp4",
+			"thumbUrl": "https://cdn.hootout.com/VidyBack-videos/HPPaDctgF5UP63QYPLqotr9kg5I2/api/ce7mLa20eeyQ1XNdwLb4.jpg",
+			"imageType": "Instagram Stories",
+			"outroType": null,
+			"introType": null,
+			"Height": 1920,
+			"Width": 1080,
+			"height": 1920,
+			"width": 1080,
+			"introId": null,
+			"outroId": null,
+			"isTransparent": false,
+			"AddId": "",
+			"volume": 1,
+			"noBlur": false,
+			"month": "december",
+			"date": 25,
+			"isMultipleTemplate": true,
+			"templateId": "myeZdfp9XiLq7TsUxu7OT",
+			"id": "myeZdfp9XiLq7TsUxu7OT",
+			"previews": []
+		},
+		{
+			"version": 1,
+			"gifUrl": "",
+			"bgVideoUrl": [
+				""
+			],
+			"fontUrl": [
+				""
+			],
+			"bgImageUrl": [
+				""
+			],
+			"bgMusicUrl": "https://cdn.hootout.com/vidyback/music/Festive/mixkit-a-very-happy-christmas-897.mp3",
+			"fillEnabled": true,
+			"forWebsites": [],
+			"pro": false,
+			"createdOn": "2026-12-15T06:36:00.000Z",
+			"extraComps": [
+				{
+					"index": 2,
+					"compId": "1705320145920_19-brnad Outro-with elements"
+				}
+			],
+			"widgetsDefinition": [
+				{
+					"mappingKeyMandatory": false,
+					"Height": "100%",
+					"Width": "100%",
+					"StartTime": 0,
+					"EndTime": -1,
+					"URLS": [],
+					"mappingKeyValue": "",
+					"URL": "https://cdn.hootout.com/VidyBack-videos/templates/29-christmas-special-offer-story-template-1797316491121.json",
+					"X": "0.0%",
+					"Y": "0.0%",
+					"type": "SVG_SINGLE",
+					"duration": 10
+				}
+			],
+			"type": "Instagram Stories",
+			"name": "29-christmas-special-offer-story-template",
+			"brandEnabled": false,
+			"brandType": "X1",
+			"category": [
+				"p_fest"
+			],
+			"vidUrl": "https://cdn.hootout.com/VidyBack-videos/HPPaDctgF5UP63QYPLqotr9kg5I2/api/l8qqfk9BRrh3eUB3d0yc.mp4",
+			"thumbUrl": "https://cdn.hootout.com/VidyBack-videos/HPPaDctgF5UP63QYPLqotr9kg5I2/api/ce7mLa20eeyQ1XNdwLb4.jpg",
+			"imageType": "Instagram Stories",
+			"outroType": null,
+			"introType": null,
+			"Height": 1920,
+			"Width": 1080,
+			"height": 1920,
+			"width": 1080,
+			"introId": null,
+			"outroId": null,
+			"isTransparent": false,
+			"AddId": "",
+			"volume": 1,
+			"noBlur": false,
+			"month": "december",
+			"date": 25,
+			"isMultipleTemplate": false,
+			"templateId": "myeZdfp9XiLq7TsUxu7OT",
+			"id": "myeZdfp9XiLq7TsUxu7OT",
+			"previews": []
+		},
+		{
+			"version": 1,
+			"gifUrl": "",
+			"bgVideoUrl": [
+				""
+			],
+			"fontUrl": [
+				""
+			],
+			"bgImageUrl": [
+				""
+			],
+			"bgMusicUrl": "https://cdn.hootout.com/vidyback/music/Festive/mixkit-a-very-happy-christmas-897.mp3",
+			"fillEnabled": true,
+			"forWebsites": [],
+			"pro": false,
 			"createdOn": "2026-12-15T06:05:00.000Z",
 			"extraComps": [
 				{
