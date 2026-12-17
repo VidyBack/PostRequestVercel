@@ -31390,7 +31390,8 @@
 			"AddId": "",
 			"noBlur": false,
 			"volume": 0.5,
-			"month": "january",
+			"month": "december",
+			"date": 25,
 			"isMultipleTemplate": false,
 			"previews": [
 				{
@@ -34108,7 +34109,7 @@
 			"AddId": "",
 			"noBlur": false,
 			"volume": 0.8,
-			"month": "january",
+			"month": "december",
 			"isMultipleTemplate": false,
 			"previews": [
 				{
@@ -35448,7 +35449,7 @@
 			"volume": 1,
 			"noBlur": false,
 			"month": "december",
-			"date": 31,
+			"date": 25,
 			"isMultipleTemplate": false,
 			"templateId": "sdgfrttt-JadHxw6cQI8gs",
 			"id": "sdgfrttt-JadHxw6cQI8gs",
@@ -35584,7 +35585,7 @@
 			"volume": 1,
 			"noBlur": false,
 			"month": "december",
-			"date": 31,
+			"date": 25,
 			"isMultipleTemplate": false,
 			"templateId": "futyolkadHxw6monlik",
 			"id": "futyolkadHxw6monlik",
@@ -35789,7 +35790,7 @@
 			"noBlur": false,
 			"month": "december",
 			"isMultipleTemplate": false,
-			"date": 30,
+			"date": 25,
 			"previews": [],
 			"id": "Izm9xQnwtPMMEUK4B0UUK",
 			"templateId": "Izm9xQnwtPMMEUK4B0UUK"
@@ -40007,7 +40008,7 @@
 			"noBlur": false,
 			"volume": 0.9,
 			"month": "december",
-			"date": 30,
+			"date": 25,
 			"isMultipleTemplate": false,
 			"previews": [],
 			"id": "LFMnRTztvgPmIzdWZoE84",
@@ -69698,6 +69699,7 @@
 			"noBlur": false,
 			"volume": 0.5,
 			"month": "december",
+			"date": 25,
 			"isMultipleTemplate": false,
 			"previews": [
 				{
@@ -69852,6 +69854,7 @@
 			"noBlur": false,
 			"volume": 0.5,
 			"month": "december",
+			"date": 25,
 			"isMultipleTemplate": true,
 			"previews": [
 				{
@@ -72152,7 +72155,8 @@
 			"AddId": "",
 			"noBlur": true,
 			"volume": 0.5,
-			"month": "january",
+			"month": "december",
+			"date": 25,
 			"isMultipleTemplate": false,
 			"previews": [
 				{
@@ -72299,7 +72303,8 @@
 			"AddId": "",
 			"noBlur": true,
 			"volume": 0.5,
-			"month": "january",
+			"month": "december",
+			"date": 25,
 			"isMultipleTemplate": true,
 			"previews": [
 				{
@@ -72447,6 +72452,7 @@
 			"noBlur": false,
 			"volume": 0.5,
 			"month": "december",
+			"date": 25,
 			"isMultipleTemplate": false,
 			"previews": [
 				{
@@ -72601,6 +72607,7 @@
 			"noBlur": false,
 			"volume": 0.5,
 			"month": "december",
+			"date": 25,
 			"isMultipleTemplate": true,
 			"previews": [
 				{
@@ -72755,6 +72762,7 @@
 			"noBlur": false,
 			"volume": 0.5,
 			"month": "december",
+			"date": 25,
 			"isMultipleTemplate": false,
 			"previews": [
 				{
@@ -72909,6 +72917,7 @@
 			"noBlur": false,
 			"volume": 0.5,
 			"month": "december",
+			"date": 25,
 			"isMultipleTemplate": true,
 			"previews": [
 				{
@@ -99841,7 +99850,8 @@
 			"AddId": "",
 			"volume": 0.9,
 			"noBlur": false,
-			"month": "january",
+			"month": "december",
+			"date": 25,
 			"isMultipleTemplate": true,
 			"previews": [],
 			"id": "_oO7lcwf8Np-B7qTwREuf",
@@ -99908,7 +99918,8 @@
 			"AddId": "",
 			"volume": 0.9,
 			"noBlur": false,
-			"month": "january",
+			"month": "december",
+			"date": 25,
 			"isMultipleTemplate": false,
 			"previews": [],
 			"id": "_oO7lcwf8Np-B7qTwREuf",
@@ -134609,6 +134620,414 @@
 			"bgImageUrl": [
 				""
 			],
+			"bgMusicUrl": "https://cdn.hootout.com/VidyBack-videos/vbe_IkuA4_1718105998087_this-our-year-happy-new-year-927.mp3",
+			"fillEnabled": true,
+			"forWebsites": [],
+			"pro": false,
+			"createdOn": "2026-12-16T05:53:00.000Z",
+			"extraComps": [
+				{
+					"index": 2,
+					"compId": "1705322724854_19 Brand Outro portrait with elements "
+				}
+			],
+			"widgetsDefinition": [
+				{
+					"mappingKeyMandatory": false,
+					"Height": "100%",
+					"Width": "100%",
+					"StartTime": 0,
+					"EndTime": -1,
+					"URLS": [],
+					"mappingKeyValue": "",
+					"URL": "https://cdn.hootout.com/VidyBack-videos/templates/30-new-year-post-card-portrait-template-1797400302948.json",
+					"X": "0.0%",
+					"Y": "0.0%",
+					"type": "SVG_SINGLE",
+					"duration": 10
+				}
+			],
+			"type": "Post 4:5",
+			"name": "30-new-year-post-card-portrait-template",
+			"brandEnabled": false,
+			"brandType": "X1",
+			"category": [
+				"p_na"
+			],
+			"vidUrl": "https://cdn.hootout.com/VidyBack-videos/HPPaDctgF5UP63QYPLqotr9kg5I2/api/z6vFsnQ386r2ZUo2j8jM.mp4",
+			"thumbUrl": "https://cdn.hootout.com/VidyBack-videos/HPPaDctgF5UP63QYPLqotr9kg5I2/api/VQAKb7CSBLpF6d5bYdEX.jpg",
+			"imageType": "Post 4:5",
+			"outroType": null,
+			"introType": null,
+			"Height": 1350,
+			"Width": 1080,
+			"height": 1350,
+			"width": 1080,
+			"introId": null,
+			"outroId": null,
+			"isTransparent": false,
+			"AddId": "",
+			"volume": 1,
+			"noBlur": false,
+			"month": "january",
+			"date": 1,
+			"isMultipleTemplate": true,
+			"templateId": "kB2rAEFDyGQNpLaHqQf7o",
+			"id": "kB2rAEFDyGQNpLaHqQf7o",
+			"previews": []
+		},
+		{
+			"version": 1,
+			"gifUrl": "",
+			"bgVideoUrl": [
+				""
+			],
+			"fontUrl": [
+				""
+			],
+			"bgImageUrl": [
+				""
+			],
+			"bgMusicUrl": "https://cdn.hootout.com/VidyBack-videos/vbe_IkuA4_1718105998087_this-our-year-happy-new-year-927.mp3",
+			"fillEnabled": true,
+			"forWebsites": [],
+			"pro": false,
+			"createdOn": "2026-12-16T05:53:00.000Z",
+			"extraComps": [
+				{
+					"index": 2,
+					"compId": "1705322724854_19 Brand Outro portrait with elements "
+				}
+			],
+			"widgetsDefinition": [
+				{
+					"mappingKeyMandatory": false,
+					"Height": "100%",
+					"Width": "100%",
+					"StartTime": 0,
+					"EndTime": -1,
+					"URLS": [],
+					"mappingKeyValue": "",
+					"URL": "https://cdn.hootout.com/VidyBack-videos/templates/30-new-year-post-card-portrait-template-1797400302948.json",
+					"X": "0.0%",
+					"Y": "0.0%",
+					"type": "SVG_SINGLE",
+					"duration": 10
+				}
+			],
+			"type": "Post 4:5",
+			"name": "30-new-year-post-card-portrait-template",
+			"brandEnabled": false,
+			"brandType": "X1",
+			"category": [
+				"p_na"
+			],
+			"vidUrl": "https://cdn.hootout.com/VidyBack-videos/HPPaDctgF5UP63QYPLqotr9kg5I2/api/z6vFsnQ386r2ZUo2j8jM.mp4",
+			"thumbUrl": "https://cdn.hootout.com/VidyBack-videos/HPPaDctgF5UP63QYPLqotr9kg5I2/api/VQAKb7CSBLpF6d5bYdEX.jpg",
+			"imageType": "Post 4:5",
+			"outroType": null,
+			"introType": null,
+			"Height": 1350,
+			"Width": 1080,
+			"height": 1350,
+			"width": 1080,
+			"introId": null,
+			"outroId": null,
+			"isTransparent": false,
+			"AddId": "",
+			"volume": 1,
+			"noBlur": false,
+			"month": "january",
+			"date": 1,
+			"isMultipleTemplate": false,
+			"templateId": "kB2rAEFDyGQNpLaHqQf7o",
+			"id": "kB2rAEFDyGQNpLaHqQf7o",
+			"previews": []
+		},
+		{
+			"version": 1,
+			"gifUrl": "",
+			"bgVideoUrl": [
+				""
+			],
+			"fontUrl": [
+				""
+			],
+			"bgImageUrl": [
+				""
+			],
+			"bgMusicUrl": "https://cdn.hootout.com/vidyback/music/Festive/mixkit-a-very-happy-christmas-897.mp3",
+			"fillEnabled": true,
+			"forWebsites": [],
+			"pro": false,
+			"createdOn": "2026-12-15T06:36:00.000Z",
+			"extraComps": [
+				{
+					"index": 2,
+					"compId": "1705320145920_19-brnad Outro-with elements"
+				}
+			],
+			"widgetsDefinition": [
+				{
+					"mappingKeyMandatory": false,
+					"Height": "100%",
+					"Width": "100%",
+					"StartTime": 0,
+					"EndTime": -1,
+					"URLS": [],
+					"mappingKeyValue": "",
+					"URL": "https://cdn.hootout.com/VidyBack-videos/templates/29-christmas-special-offer-story-template-1797316491121.json",
+					"X": "0.0%",
+					"Y": "0.0%",
+					"type": "SVG_SINGLE",
+					"duration": 10
+				}
+			],
+			"type": "Instagram Stories",
+			"name": "29-christmas-special-offer-story-template",
+			"brandEnabled": false,
+			"brandType": "X1",
+			"category": [
+				"p_na"
+			],
+			"vidUrl": "https://cdn.hootout.com/VidyBack-videos/HPPaDctgF5UP63QYPLqotr9kg5I2/api/l8qqfk9BRrh3eUB3d0yc.mp4",
+			"thumbUrl": "https://cdn.hootout.com/VidyBack-videos/HPPaDctgF5UP63QYPLqotr9kg5I2/api/ce7mLa20eeyQ1XNdwLb4.jpg",
+			"imageType": "Instagram Stories",
+			"outroType": null,
+			"introType": null,
+			"Height": 1920,
+			"Width": 1080,
+			"height": 1920,
+			"width": 1080,
+			"introId": null,
+			"outroId": null,
+			"isTransparent": false,
+			"AddId": "",
+			"volume": 1,
+			"noBlur": false,
+			"month": "december",
+			"date": 25,
+			"isMultipleTemplate": true,
+			"templateId": "myeZdfp9XiLq7TsUxu7OT",
+			"id": "myeZdfp9XiLq7TsUxu7OT",
+			"previews": []
+		},
+		{
+			"version": 1,
+			"gifUrl": "",
+			"bgVideoUrl": [
+				""
+			],
+			"fontUrl": [
+				""
+			],
+			"bgImageUrl": [
+				""
+			],
+			"bgMusicUrl": "https://cdn.hootout.com/vidyback/music/Festive/mixkit-a-very-happy-christmas-897.mp3",
+			"fillEnabled": true,
+			"forWebsites": [],
+			"pro": false,
+			"createdOn": "2026-12-15T06:36:00.000Z",
+			"extraComps": [
+				{
+					"index": 2,
+					"compId": "1705320145920_19-brnad Outro-with elements"
+				}
+			],
+			"widgetsDefinition": [
+				{
+					"mappingKeyMandatory": false,
+					"Height": "100%",
+					"Width": "100%",
+					"StartTime": 0,
+					"EndTime": -1,
+					"URLS": [],
+					"mappingKeyValue": "",
+					"URL": "https://cdn.hootout.com/VidyBack-videos/templates/29-christmas-special-offer-story-template-1797316491121.json",
+					"X": "0.0%",
+					"Y": "0.0%",
+					"type": "SVG_SINGLE",
+					"duration": 10
+				}
+			],
+			"type": "Instagram Stories",
+			"name": "29-christmas-special-offer-story-template",
+			"brandEnabled": false,
+			"brandType": "X1",
+			"category": [
+				"p_na"
+			],
+			"vidUrl": "https://cdn.hootout.com/VidyBack-videos/HPPaDctgF5UP63QYPLqotr9kg5I2/api/l8qqfk9BRrh3eUB3d0yc.mp4",
+			"thumbUrl": "https://cdn.hootout.com/VidyBack-videos/HPPaDctgF5UP63QYPLqotr9kg5I2/api/ce7mLa20eeyQ1XNdwLb4.jpg",
+			"imageType": "Instagram Stories",
+			"outroType": null,
+			"introType": null,
+			"Height": 1920,
+			"Width": 1080,
+			"height": 1920,
+			"width": 1080,
+			"introId": null,
+			"outroId": null,
+			"isTransparent": false,
+			"AddId": "",
+			"volume": 1,
+			"noBlur": false,
+			"month": "december",
+			"date": 25,
+			"isMultipleTemplate": false,
+			"templateId": "myeZdfp9XiLq7TsUxu7OT",
+			"id": "myeZdfp9XiLq7TsUxu7OT",
+			"previews": []
+		},
+		{
+			"version": 1,
+			"gifUrl": "",
+			"bgVideoUrl": [
+				""
+			],
+			"fontUrl": [
+				""
+			],
+			"bgImageUrl": [
+				""
+			],
+			"bgMusicUrl": "https://cdn.hootout.com/vidyback/music/Festive/mixkit-a-very-happy-christmas-897.mp3",
+			"fillEnabled": true,
+			"forWebsites": [],
+			"pro": false,
+			"createdOn": "2026-12-15T06:05:00.000Z",
+			"extraComps": [
+				{
+					"index": 2,
+					"compId": "1705322724854_19 Brand Outro portrait with elements "
+				}
+			],
+			"widgetsDefinition": [
+				{
+					"mappingKeyMandatory": false,
+					"Height": "100%",
+					"Width": "100%",
+					"StartTime": 0,
+					"EndTime": -1,
+					"URLS": [],
+					"mappingKeyValue": "",
+					"URL": "https://cdn.hootout.com/VidyBack-videos/templates/28-christmas-cake-specials-portrait-template-1797314605225.json",
+					"X": "0.0%",
+					"Y": "0.0%",
+					"type": "SVG_SINGLE",
+					"duration": 10
+				}
+			],
+			"type": "Post 4:5",
+			"name": "28-christmas-cake-specials-portrait-template",
+			"brandEnabled": false,
+			"brandType": "X1",
+			"category": [
+				"p_na"
+			],
+			"vidUrl": "https://cdn.hootout.com/VidyBack-videos/HPPaDctgF5UP63QYPLqotr9kg5I2/api/50jLjxxBQtJzpH7z3KnZ.mp4",
+			"thumbUrl": "https://cdn.hootout.com/VidyBack-videos/HPPaDctgF5UP63QYPLqotr9kg5I2/api/ZMRPawi5Jl5BifzhQd9X.jpg",
+			"imageType": "Post 4:5",
+			"outroType": null,
+			"introType": null,
+			"Height": 1350,
+			"Width": 1080,
+			"height": 1350,
+			"width": 1080,
+			"introId": null,
+			"outroId": null,
+			"isTransparent": false,
+			"AddId": "",
+			"volume": 1,
+			"noBlur": false,
+			"month": "december",
+			"date": 25,
+			"isMultipleTemplate": true,
+			"templateId": "Nkkoh-kWwTpVQeRcea8Uy",
+			"id": "Nkkoh-kWwTpVQeRcea8Uy",
+			"previews": []
+		},
+		{
+			"version": 1,
+			"gifUrl": "",
+			"bgVideoUrl": [
+				""
+			],
+			"fontUrl": [
+				""
+			],
+			"bgImageUrl": [
+				""
+			],
+			"bgMusicUrl": "https://cdn.hootout.com/vidyback/music/Festive/mixkit-a-very-happy-christmas-897.mp3",
+			"fillEnabled": true,
+			"forWebsites": [],
+			"pro": false,
+			"createdOn": "2026-12-15T06:05:00.000Z",
+			"extraComps": [
+				{
+					"index": 2,
+					"compId": "1705322724854_19 Brand Outro portrait with elements "
+				}
+			],
+			"widgetsDefinition": [
+				{
+					"mappingKeyMandatory": false,
+					"Height": "100%",
+					"Width": "100%",
+					"StartTime": 0,
+					"EndTime": -1,
+					"URLS": [],
+					"mappingKeyValue": "",
+					"URL": "https://cdn.hootout.com/VidyBack-videos/templates/28-christmas-cake-specials-portrait-template-1797314605225.json",
+					"X": "0.0%",
+					"Y": "0.0%",
+					"type": "SVG_SINGLE",
+					"duration": 10
+				}
+			],
+			"type": "Post 4:5",
+			"name": "28-christmas-cake-specials-portrait-template",
+			"brandEnabled": false,
+			"brandType": "X1",
+			"category": [
+				"p_na"
+			],
+			"vidUrl": "https://cdn.hootout.com/VidyBack-videos/HPPaDctgF5UP63QYPLqotr9kg5I2/api/50jLjxxBQtJzpH7z3KnZ.mp4",
+			"thumbUrl": "https://cdn.hootout.com/VidyBack-videos/HPPaDctgF5UP63QYPLqotr9kg5I2/api/ZMRPawi5Jl5BifzhQd9X.jpg",
+			"imageType": "Post 4:5",
+			"outroType": null,
+			"introType": null,
+			"Height": 1350,
+			"Width": 1080,
+			"height": 1350,
+			"width": 1080,
+			"introId": null,
+			"outroId": null,
+			"isTransparent": false,
+			"AddId": "",
+			"volume": 1,
+			"noBlur": false,
+			"month": "december",
+			"date": 25,
+			"isMultipleTemplate": false,
+			"templateId": "Nkkoh-kWwTpVQeRcea8Uy",
+			"id": "Nkkoh-kWwTpVQeRcea8Uy",
+			"previews": []
+		},
+		{
+			"version": 1,
+			"gifUrl": "",
+			"bgVideoUrl": [
+				""
+			],
+			"fontUrl": [
+				""
+			],
+			"bgImageUrl": [
+				""
+			],
 			"bgMusicUrl": "https://cdn.hootout.com/VidyBack-videos/vbe_G3YAM_1774437146330_Starlight_Strut.mp3",
 			"fillEnabled": true,
 			"forWebsites": [],
@@ -155322,7 +155741,8 @@
 			"AddId": "",
 			"volume": 1,
 			"noBlur": false,
-			"month": "january",
+			"month": "december",
+			"date": 25,
 			"isMultipleTemplate": true,
 			"previews": [],
 			"id": "4cqzwHDHFR-d1ZIebp12L",
@@ -155389,7 +155809,8 @@
 			"AddId": "",
 			"volume": 1,
 			"noBlur": false,
-			"month": "january",
+			"month": "december",
+			"date": 25,
 			"isMultipleTemplate": false,
 			"previews": [],
 			"id": "4cqzwHDHFR-d1ZIebp12L",
